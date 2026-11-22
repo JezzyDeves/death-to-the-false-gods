@@ -107,3 +107,15 @@ _Avoid_: Surrender, mercy, parley
 **Condition**:
 Something about a body's present state that makes it fight worse: weakened by blood loss, distracted by pain, short of breath, on the ground, or with a function impaired or lost.
 _Avoid_: Status effect, debuff, penalty
+
+**Choice**:
+One option the game offers the player at a moment when the player must decide, such as an action on their turn, a defence against a strike, or a place to travel to. The player can only ever pick from the choices offered.
+_Avoid_: Intent, command, option, input
+
+**Seed**:
+The number a world is generated from. The same seed and the same choices give the same playthrough.
+_Avoid_: World id, random key
+
+**Content**:
+The authored data the game loads rather than generates, such as tissues, layer plans, assemblies, and body plans.
+_Avoid_: Assets, config, game data, mods
